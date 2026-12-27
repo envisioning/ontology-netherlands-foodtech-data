@@ -7166,6 +7166,93 @@
         }
       ]
     },
+    "tech:soft-robotics-and-bio-inspired-grippers-1be7c2c5-03e1-4f07-ae95-f929bae05cce": {
+      "level": 8,
+      "explainer": "soft-robotic-grippers",
+      "explainer_text": {
+        "headline": "Loose grains flow around an irregular shape, then vacuum locks them solid.",
+        "caption": "In this granular jamming design, one kind of soft gripper, the grip adapts to the object passively, which reduces the need for complex sensing and precise control."
+      },
+      "description": [
+        "Soft grippers are made from flexible materials that conform to delicate or irregular objects, so they can handle those objects without damage. The materials include silicone elastomers, thermoplastic polyurethanes and similar polymers. Pneumatic actuation, in which compressed air inflates chambers in the gripper, is the most common way to drive them. Hydraulic and cable-driven mechanisms are alternatives. Shape-memory alloys and electroactive polymers appear in more advanced designs. Granular jamming grippers take a different route: particles inside a flexible membrane switch between a fluid-like state and a solid state under vacuum. Because soft grippers distribute contact force over larger areas and passively adapt to object geometry, they reduce the need for complex sensing and control.",
+        "Soft grippers can reduce product damage rates significantly compared with rigid grippers. A single soft gripper can handle multiple products without custom tooling or tool changes. In food processing, they allow strawberries or pastries to be sorted and packaged without bruising. They can also gently handle strawberries, tomatoes, peaches and leafy greens without bruising. In harvesting, they can selectively pick ripe fruit while leaving unripe fruit on the plant.",
+        "By 2024, several automation providers offered soft grippers as alternatives to rigid grippers for specific use cases. As of 2026, machine vision and AI are being combined with soft grippers to assess object condition and adjust grip strength dynamically. Soft grippers are also paired with computer vision that assesses ripeness, which enables autonomous harvesting decisions."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1984-01-05",
+          "event": "Bridgestone and Hitachi filed a Japanese patent for a robot hand with rubber, braided pneumatic contracting bodies that grip objects softly without damage.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/JPS60146695A/en",
+            "title": "JPS60146695A - Robot hand"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2010-09-22",
+          "event": "Brown et al. (University of Chicago, Cornell, iRobot) posted the first experiments of a universal gripper made of a granular-filled membrane that jams under vacuum to grip varied objects.",
+          "confidence": "high",
+          "source": {
+            "url": "https://arxiv.org/abs/1009.4444",
+            "title": "Universal Robotic Gripper based on the Jamming of Granular Material"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2015-05",
+          "event": "Harvard (Wood lab, Wyss Institute) field-tested soft elastomer grippers on a remotely operated vehicle in the Red Sea at 100 to 170 m, collecting delicate coral intact.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://wyss.harvard.edu/news/squishy-robot-fingers-aid-deep-sea-exploration",
+            "title": "Squishy robot fingers aid deep sea exploration"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2015-12",
+          "event": "Soft Robotics Inc. made its elastomer pneumatic soft gripper commercially available in late 2015, mounted on third-party industrial robot arms such as ABB.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://techcrunch.com/?p=1464857",
+            "title": "How marine biology inspired Soft Robotics' industrial grippers"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "A key feature of soft robotics is their ability to gently grab and pick up objects.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Getting a Grip",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-399"
+        },
+        {
+          "year": 2024,
+          "statement": "Traditionally, robots have not been nimble enough to handle delicate objects: They apply too much force, making them unsuitable for human replacement.",
+          "verdict": null,
+          "about": {
+            "title": "Soft Robotics/Getting a Grip",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-431"
+        },
+        {
+          "year": 2025,
+          "statement": "Soft robotics is advancing rapidly, transforming industries from logistics to health care by enabling robots to grip objects with human-like dexterity.",
+          "verdict": null,
+          "about": {
+            "title": "Soft Robotics Get a Grip",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-421"
+        }
+      ]
+    },
     "tech:controlled-environment-agriculture-d52839fb-7a70-4f33-8fa4-6000a3be6dbb": {
       "level": 9,
       "explainer": "controlled-environment-agriculture",
@@ -7297,93 +7384,6 @@
             "relation": "broader"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-486"
-        }
-      ]
-    },
-    "tech:soft-robotics-and-bio-inspired-grippers-1be7c2c5-03e1-4f07-ae95-f929bae05cce": {
-      "level": 8,
-      "explainer": "soft-robotic-grippers",
-      "explainer_text": {
-        "headline": "Loose grains flow around an irregular shape, then vacuum locks them solid.",
-        "caption": "In this granular jamming design, one kind of soft gripper, the grip adapts to the object passively, which reduces the need for complex sensing and precise control."
-      },
-      "description": [
-        "Soft grippers are made from flexible materials that conform to delicate or irregular objects, so they can handle those objects without damage. The materials include silicone elastomers, thermoplastic polyurethanes and similar polymers. Pneumatic actuation, in which compressed air inflates chambers in the gripper, is the most common way to drive them. Hydraulic and cable-driven mechanisms are alternatives. Shape-memory alloys and electroactive polymers appear in more advanced designs. Granular jamming grippers take a different route: particles inside a flexible membrane switch between a fluid-like state and a solid state under vacuum. Because soft grippers distribute contact force over larger areas and passively adapt to object geometry, they reduce the need for complex sensing and control.",
-        "Soft grippers can reduce product damage rates significantly compared with rigid grippers. A single soft gripper can handle multiple products without custom tooling or tool changes. In food processing, they allow strawberries or pastries to be sorted and packaged without bruising. They can also gently handle strawberries, tomatoes, peaches and leafy greens without bruising. In harvesting, they can selectively pick ripe fruit while leaving unripe fruit on the plant.",
-        "By 2024, several automation providers offered soft grippers as alternatives to rigid grippers for specific use cases. As of 2026, machine vision and AI are being combined with soft grippers to assess object condition and adjust grip strength dynamically. Soft grippers are also paired with computer vision that assesses ripeness, which enables autonomous harvesting decisions."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1984-01-05",
-          "event": "Bridgestone and Hitachi filed a Japanese patent for a robot hand with rubber, braided pneumatic contracting bodies that grip objects softly without damage.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/JPS60146695A/en",
-            "title": "JPS60146695A - Robot hand"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2010-09-22",
-          "event": "Brown et al. (University of Chicago, Cornell, iRobot) posted the first experiments of a universal gripper made of a granular-filled membrane that jams under vacuum to grip varied objects.",
-          "confidence": "high",
-          "source": {
-            "url": "https://arxiv.org/abs/1009.4444",
-            "title": "Universal Robotic Gripper based on the Jamming of Granular Material"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2015-05",
-          "event": "Harvard (Wood lab, Wyss Institute) field-tested soft elastomer grippers on a remotely operated vehicle in the Red Sea at 100 to 170 m, collecting delicate coral intact.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://wyss.harvard.edu/news/squishy-robot-fingers-aid-deep-sea-exploration",
-            "title": "Squishy robot fingers aid deep sea exploration"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2015-12",
-          "event": "Soft Robotics Inc. made its elastomer pneumatic soft gripper commercially available in late 2015, mounted on third-party industrial robot arms such as ABB.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://techcrunch.com/?p=1464857",
-            "title": "How marine biology inspired Soft Robotics' industrial grippers"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "A key feature of soft robotics is their ability to gently grab and pick up objects.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Getting a Grip",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-399"
-        },
-        {
-          "year": 2024,
-          "statement": "Traditionally, robots have not been nimble enough to handle delicate objects: They apply too much force, making them unsuitable for human replacement.",
-          "verdict": null,
-          "about": {
-            "title": "Soft Robotics/Getting a Grip",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-431"
-        },
-        {
-          "year": 2025,
-          "statement": "Soft robotics is advancing rapidly, transforming industries from logistics to health care by enabling robots to grip objects with human-like dexterity.",
-          "verdict": null,
-          "about": {
-            "title": "Soft Robotics Get a Grip",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-421"
         }
       ]
     },
