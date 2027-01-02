@@ -805,7 +805,103 @@
         ]
       }
     ],
-    "links": []
+    "links": [
+      {
+        "to": "node-oem-jbt-marel",
+        "kind": "delivers_with",
+        "from": "node-cap-hygienic-machinery"
+      },
+      {
+        "to": "node-oem-gea",
+        "kind": "delivers_with",
+        "from": "node-cap-fermentation-extrusion"
+      },
+      {
+        "to": "node-oem-priva",
+        "kind": "delivers_with",
+        "from": "node-cap-greenhouse-robotics"
+      },
+      {
+        "to": "node-wur",
+        "kind": "delivers_with",
+        "from": "node-cap-greenhouse-robotics"
+      },
+      {
+        "to": "node-res-circular-materials",
+        "kind": "uses",
+        "from": "node-cap-circular-packaging"
+      },
+      {
+        "to": "node-ctx-eu-regulation",
+        "kind": "constrained_by",
+        "from": "node-cap-circular-packaging"
+      },
+      {
+        "to": "node-res-edge-mechatronics",
+        "kind": "uses",
+        "from": "node-cap-optical-sorting"
+      },
+      {
+        "to": "node-cust-alt-protein-scaleups",
+        "kind": "funds",
+        "from": "node-oost-nl"
+      },
+      {
+        "to": "node-res-pilot-plants",
+        "kind": "funds",
+        "from": "node-oost-nl"
+      },
+      {
+        "to": "node-cust-alt-protein-scaleups",
+        "kind": "regulates",
+        "from": "node-efsa"
+      },
+      {
+        "to": "node-cust-processors",
+        "kind": "regulates",
+        "from": "node-nvwa"
+      },
+      {
+        "to": "node-res-pilot-plants",
+        "kind": "uses",
+        "from": "node-proc-rapid-industrialization"
+      },
+      {
+        "to": "node-nizo",
+        "kind": "delivers_with",
+        "from": "node-res-pilot-plants"
+      },
+      {
+        "to": "node-foodvalley",
+        "kind": "delivers_with",
+        "from": "node-res-pilot-plants"
+      },
+      {
+        "to": "node-biotech-campus-delft",
+        "kind": "delivers_with",
+        "from": "node-res-pilot-plants"
+      },
+      {
+        "to": "node-oem-vanderlande",
+        "kind": "delivers_with",
+        "from": "node-res-cold-chain"
+      },
+      {
+        "to": "node-cap-hygienic-machinery",
+        "kind": "affects",
+        "from": "node-ctx-global-oem-rivals"
+      },
+      {
+        "to": "node-res-edge-mechatronics",
+        "kind": "affects",
+        "from": "node-ctx-eu-regulation"
+      },
+      {
+        "to": "node-cust-alt-protein-scaleups",
+        "kind": "serves",
+        "from": "node-chan-trade-fairs"
+      }
+    ]
   },
   "doc_links": [],
   "starlings_live": null,
@@ -3571,7 +3667,7 @@
       "added_at": "2026-12-25T18:40:00Z"
     }
   ],
-  "built_at": "2026-12-31T09:55:16.204Z",
+  "built_at": "2027-01-01T13:20:21.585Z",
   "implications": [
     {
       "id": "imp-20261201-uk-food-regulators-sandbox-widens-to-include-pre",
@@ -4036,7 +4132,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:netherlands-foodtech",
-    "checked_at": "2026-12-31T09:55:16.144Z",
+    "checked_at": "2027-01-01T13:20:21.536Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -4844,16 +4940,6 @@
           }
         },
         {
-          "level": 3,
-          "reached_on": "2014",
-          "event": "Cornell and NASA Langley built a model of each test specimen's as-manufactured geometry to predict which of two crack paths that specimen would take, using specimens from the 2012 Sandia Fracture Challenge.",
-          "confidence": "low",
-          "source": {
-            "url": "https://doi.org/10.1155/2014/439278",
-            "title": "On the Effects of Modeling As-Manufactured Geometry: Toward Digital Twin"
-          }
-        },
-        {
           "level": 4,
           "reached_on": "2015-09-01",
           "event": "Researchers published a sensor-data-driven model of a full-scale wind turbine blade, applied to an actual fatigue test of the blade, that predicted where damage formed and how it progressed to failure.",
@@ -5308,16 +5394,6 @@
           "source": {
             "url": "https://ntrs.nasa.gov/citations/20120008178",
             "title": "The Digital Twin Paradigm for Future NASA and U.S. Air Force Vehicles"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2014",
-          "event": "Cornell and NASA Langley built a model of each test specimen's as-manufactured geometry to predict which of two crack paths that specimen would take, using specimens from the 2012 Sandia Fracture Challenge.",
-          "confidence": "low",
-          "source": {
-            "url": "https://doi.org/10.1155/2014/439278",
-            "title": "On the Effects of Modeling As-Manufactured Geometry: Toward Digital Twin"
           }
         },
         {
@@ -5914,209 +5990,199 @@
         }
       ]
     },
-    "tech:controlled-environment-agriculture-d52839fb-7a70-4f33-8fa4-6000a3be6dbb": {
-      "level": 9,
-      "explainer": "controlled-environment-agriculture",
+    "tech:soft-robotic-grippers-2b0c495a-4475-4a13-b8f7-00bb8340cc44": {
+      "level": 8,
+      "explainer": "soft-robotic-grippers",
       "explainer_text": {
-        "headline": "Algorithms set the greenhouse climate from plant health, weather forecasts and energy costs.",
-        "caption": "Temperature, humidity, CO2 and light are steered to the crop, a way to adapt food production to places such as deserts, cities and arctic regions."
+        "headline": "Loose grains flow around an irregular shape, then vacuum locks them solid.",
+        "caption": "In this granular jamming design, one kind of soft gripper, the grip adapts to the object passively, which reduces the need for complex sensing and precise control."
       },
       "description": [
-        "It is fully proven, but commercial use is at an early stage.",
-        "No record yet: Cost, Barriers, Dependencies.",
-        "In controlled environment agriculture, sensors in a greenhouse or indoor farm track the conditions around the crop. A climate computer then adjusts temperature, humidity, light, carbon dioxide and nutrient supply. Some systems use machine learning to choose these settings from plant health, weather forecasts and energy costs. Closed water loops recover water and use it again, and LED lamps can be tuned to supply light for the plants.",
-        "The aim is to produce food where open fields struggle, such as deserts, cities and arctic regions. Unlike field farming, the grower sets much of the crop's environment instead of depending on the local weather."
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "The fingers of a soft gripper are made of silicone, polyurethane or similar polymers. Usually compressed air inflates chambers inside them to bend them around an object, though cables or liquids can drive them instead. Another design presses a grain-filled flexible pouch against the object, then applies vacuum to lock the grains solid.",
+        "Soft grippers handle fragile goods such as ripe fruit and pastries, and one gripper can take varied shapes without a tool change. Unlike rigid grippers, they spread contact force and adapt passively, so they need less sensing and control."
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1861",
-          "event": "Mangon used carbon lamps on plants, an early report that plants respond to electric light in place of sunlight.",
+          "level": 2,
+          "reached_on": "1984-01-05",
+          "event": "Bridgestone and Hitachi filed a Japanese patent for a robot hand with rubber, braided pneumatic contracting bodies that grip objects softly without damage.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.controlledenvironments.org/history-and-applications-in-controlled-environments-j-downs/",
-            "title": "History and applications in controlled environments (R. J. Downs)"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1927-12-27",
-          "event": "Patent application for producing artificial climates (temperature, humidity and light in an enclosure), stating that conditions under which plants thrive could be produced in any locality.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US1827530",
-            "title": "US1827530A - Method and apparatus for producing artificial climates"
+            "url": "https://patents.google.com/patent/JPS60146695A/en",
+            "title": "JPS60146695A - Robot hand"
           }
         },
         {
           "level": 3,
-          "reached_on": "1949",
-          "event": "Earhart Plant Research Laboratory (first phytotron) built at Caltech under Frits Went: a lab that controls temperature, light and humidity for plant growth experiments.",
+          "reached_on": "1989",
+          "event": "Koichi Suzumori and colleagues demonstrated a four-fingered gripper driven by soft fluidic actuators.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Phytotron",
-            "title": "Phytotron"
+            "url": "https://iopscience.iop.org/article/10.1088/1361-665X/ac383a",
+            "title": "Review of soft fluidic actuators: classification and materials modeling analysis"
           }
         },
         {
           "level": 4,
-          "reached_on": "1963",
-          "event": "Othmar Ruthner's first tower greenhouse prototype, 11 m tall with a circulating chain carrying plants, built at the Langenlois gardening school.",
+          "reached_on": "2011-01-21",
+          "event": "George Whitesides' group at Harvard reported a starfish-shaped pneumatic elastomer gripper prototype, fed with air through a thin tube, that closes like a hand and lifts a raw egg without breaking it.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.mdpi.com/2071-1050/12/13/5378",
-            "title": "Vegetable and Gardening Tower of Othmar Ruthner in the Voivodeship Park of Culture and Recreation in Chorzów: The First Example of Vertical Farming in Poland"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1964",
-          "event": "Ruthner's tower greenhouse ran at the Vienna International Horticultural Exhibition (WIG 64) and supplied fresh food to restaurants on the site.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mdpi.com/2071-1050/12/13/5378",
-            "title": "Vegetable and Gardening Tower of Othmar Ruthner in the Voivodeship Park of Culture and Recreation in Chorzów: The First Example of Vertical Farming in Poland"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1972",
-          "event": "The controlled-environment greenhouse complex on Saadiyat Island, run by Abu Dhabi's Arid Lands Research Centre with University of Arizona, reached about a ton of vegetables a day by mid-1972.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://iavs.info/spotlight-on-dr-merle-jensen-key-member-of-the-iavs-research-group-known-worldwide-for-decades-of-research-into-sand-culture/",
-            "title": "Spotlight on Dr. Merle Jensen"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1974",
-          "event": "Hoogendoorn introduced TUCO, the first climate computer designed specifically for the greenhouse industry. It built 150 systems.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.hortidaily.com/article/9819508/climate-computer-pioneer-reflects-on-half-a-century-with-hoogendoorn",
-            "title": "Climate computer pioneer reflects on half a century with Hoogendoorn"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025",
-          "event": "Market report on the Dutch commercial greenhouse market names several climate-control and greenhouse suppliers (Priva, KUBO, Ridder, Bom, Certhon) and covers Hoogendoorn; data-driven climate platforms are in use.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mordorintelligence.com/industry-reports/netherlands-commercial-greenhouse-market",
-            "title": "Netherlands Commercial Greenhouse Market Size and Share"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2020,
-          "statement": "Many countries lack the land mass or infrastructure to produce high-quality produce, so they’re bringing traditional agriculture indoors and underground, using high-tech robotics, irrigation, and lighting systems to cultivate food.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Indoor Plant Factories",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-242"
-        },
-        {
-          "year": 2021,
-          "statement": "Many countries lack the land mass or infrastructure to grow high-quality produce, so they’re bringing traditional agriculture indoors and underground, using high-tech robotics, irrigation, and lighting systems to cultivate food.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Indoor Plant Factories",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-486"
-        }
-      ]
-    },
-    "tech:automated-milking-systems-69f8c2b4-6a7c-4c63-86e5-0fd56ac28c2c": {
-      "level": 9,
-      "explainer": "automated-milking-systems",
-      "explainer_text": {
-        "headline": "The cow chooses when to be milked, and sensors in the milk line monitor its health.",
-        "caption": "The readings feed herd software that can guide feed rations or flag the need for a vet."
-      },
-      "description": [
-        "It is fully proven.",
-        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
-        "An automated milking system centers on a robotic station that a cow can enter when it chooses. While the robot milks, sensors in the milk line check health signs such as the somatic cell count. Herd software analyzes the readings and can suggest a change in feed or a veterinary check. Some designs instead milk cows in groups at fixed times.",
-        "The system is for saving milking labor and managing each animal from its own data. Where cows choose when to come, milking frequency depends on their behavior, so a cow that visits rarely is milked less often."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1971",
-          "event": "The first automatic milking system was patented in former East Germany.",
-          "confidence": "low",
-          "source": {
-            "url": "https://roboticsbiz.com/history-of-automatic-milking-systems-ams-timeline/",
-            "title": "History of automatic milking systems (AMS) - Timeline"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1983-08",
-          "event": "At the practical dairy farming school in Oentjerk, a prototype automatically attached to a cow and milked it for the first time.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://onh.nl/verhaal/levend-erfgoed-de-noord-hollandse-melkkoe",
-            "title": "Levend erfgoed: de Noord-Hollandse melkkoe"
+            "url": "https://phys.org/news/2011-01-soft-pneumatic-elastomers-robotic-arms.html",
+            "title": "Soft pneumatic elastomers for robotic arms"
           }
         },
         {
           "level": 5,
-          "reached_on": "1984",
-          "event": "IMAG ran an 11-week trial of voluntary milking on its experimental farm De Vijf Roeden. Cows visited the feeder about 5.4 times a day and gave about 5 kg more milk than with twice-daily milking. Students attached the clusters by hand.",
-          "confidence": "low",
-          "source": {
-            "url": "https://animal-health-management.blogspot.com/2012/03/automatic-milking-little-history.html",
-            "title": "Automatic milking: a little history"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1992",
-          "event": "The Lely Astronaut prototype milked its first cow in summer 1992. Lely installed the prototype at two Dutch dairy farms.",
+          "reached_on": "2015-05",
+          "event": "Harvard (Wood lab, Wyss Institute) field-tested soft elastomer grippers on a remotely operated vehicle in the Red Sea at 100 to 170 m, collecting delicate coral intact.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.lely.com/global/company/heritage/",
-            "title": "The history of Lely"
+            "url": "https://wyss.harvard.edu/news/squishy-robot-fingers-aid-deep-sea-exploration",
+            "title": "Squishy robot fingers aid deep sea exploration"
           }
         },
         {
           "level": 8,
-          "reached_on": "1995",
-          "event": "Lely made the official market introduction of the Astronaut milking robot.",
+          "reached_on": "2015-12",
+          "event": "Soft Robotics Inc. made its elastomer pneumatic soft gripper commercially available in late 2015, mounted on third-party industrial robot arms such as ABB.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.lely.com/global/company/heritage/",
-            "title": "The history of Lely"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2020",
-          "event": "AMS manufacturers estimated about 50,000 units installed worldwide, mostly in Europe and Canada.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7912558",
-            "title": "Review of automatic milking systems (PMC7912558)"
+            "url": "https://techcrunch.com/?p=1464857",
+            "title": "How marine biology inspired Soft Robotics' industrial grippers"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2014,
-          "statement": "Products and services using Agricultural robots are generally available around 2021",
-          "verdict": "hit",
+          "year": 2023,
+          "statement": "A key feature of soft robotics is their ability to gently grab and pick up objects.",
+          "verdict": "renamed",
           "about": {
-            "title": "Agricultural robots",
-            "relation": "narrower"
+            "title": "Getting a Grip",
+            "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-039"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-399"
+        },
+        {
+          "year": 2024,
+          "statement": "Traditionally, robots have not been nimble enough to handle delicate objects: They apply too much force, making them unsuitable for human replacement.",
+          "verdict": null,
+          "about": {
+            "title": "Soft Robotics/Getting a Grip",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-431"
+        },
+        {
+          "year": 2025,
+          "statement": "Soft robotics is advancing rapidly, transforming industries from logistics to health care by enabling robots to grip objects with human-like dexterity.",
+          "verdict": null,
+          "about": {
+            "title": "Soft Robotics Get a Grip",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-421"
+        }
+      ]
+    },
+    "tech:soft-robotics-and-bio-inspired-grippers-1be7c2c5-03e1-4f07-ae95-f929bae05cce": {
+      "level": 8,
+      "explainer": "soft-robotic-grippers",
+      "explainer_text": {
+        "headline": "Loose grains flow around an irregular shape, then vacuum locks them solid.",
+        "caption": "In this granular jamming design, one kind of soft gripper, the grip adapts to the object passively, which reduces the need for complex sensing and precise control."
+      },
+      "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "The fingers of a soft gripper are made of silicone, polyurethane or similar polymers. Usually compressed air inflates chambers inside them to bend them around an object, though cables or liquids can drive them instead. Another design presses a grain-filled flexible pouch against the object, then applies vacuum to lock the grains solid.",
+        "Soft grippers handle fragile goods such as ripe fruit and pastries, and one gripper can take varied shapes without a tool change. Unlike rigid grippers, they spread contact force and adapt passively, so they need less sensing and control."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1984-01-05",
+          "event": "Bridgestone and Hitachi filed a Japanese patent for a robot hand with rubber, braided pneumatic contracting bodies that grip objects softly without damage.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/JPS60146695A/en",
+            "title": "JPS60146695A - Robot hand"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1989",
+          "event": "Koichi Suzumori and colleagues demonstrated a four-fingered gripper driven by soft fluidic actuators.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://iopscience.iop.org/article/10.1088/1361-665X/ac383a",
+            "title": "Review of soft fluidic actuators: classification and materials modeling analysis"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2011-01-21",
+          "event": "George Whitesides' group at Harvard reported a starfish-shaped pneumatic elastomer gripper prototype, fed with air through a thin tube, that closes like a hand and lifts a raw egg without breaking it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://phys.org/news/2011-01-soft-pneumatic-elastomers-robotic-arms.html",
+            "title": "Soft pneumatic elastomers for robotic arms"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2015-05",
+          "event": "Harvard (Wood lab, Wyss Institute) field-tested soft elastomer grippers on a remotely operated vehicle in the Red Sea at 100 to 170 m, collecting delicate coral intact.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://wyss.harvard.edu/news/squishy-robot-fingers-aid-deep-sea-exploration",
+            "title": "Squishy robot fingers aid deep sea exploration"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2015-12",
+          "event": "Soft Robotics Inc. made its elastomer pneumatic soft gripper commercially available in late 2015, mounted on third-party industrial robot arms such as ABB.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://techcrunch.com/?p=1464857",
+            "title": "How marine biology inspired Soft Robotics' industrial grippers"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "A key feature of soft robotics is their ability to gently grab and pick up objects.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Getting a Grip",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-399"
+        },
+        {
+          "year": 2024,
+          "statement": "Traditionally, robots have not been nimble enough to handle delicate objects: They apply too much force, making them unsuitable for human replacement.",
+          "verdict": null,
+          "about": {
+            "title": "Soft Robotics/Getting a Grip",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-431"
+        },
+        {
+          "year": 2025,
+          "statement": "Soft robotics is advancing rapidly, transforming industries from logistics to health care by enabling robots to grip objects with human-like dexterity.",
+          "verdict": null,
+          "about": {
+            "title": "Soft Robotics Get a Grip",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-421"
         }
       ]
     },
@@ -6268,6 +6334,212 @@
         }
       ]
     },
+    "tech:automated-milking-systems-69f8c2b4-6a7c-4c63-86e5-0fd56ac28c2c": {
+      "level": 9,
+      "explainer": "automated-milking-systems",
+      "explainer_text": {
+        "headline": "The cow chooses when to be milked, and sensors in the milk line monitor its health.",
+        "caption": "The readings feed herd software that can guide feed rations or flag the need for a vet."
+      },
+      "description": [
+        "It is fully proven.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
+        "An automated milking system centers on a robotic station that a cow can enter when it chooses. While the robot milks, sensors in the milk line check health signs such as the somatic cell count. Herd software analyzes the readings and can suggest a change in feed or a veterinary check. Some designs instead milk cows in groups at fixed times.",
+        "The system is for saving milking labor and managing each animal from its own data. Where cows choose when to come, milking frequency depends on their behavior, so a cow that visits rarely is milked less often."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1971",
+          "event": "The first automatic milking system was patented in former East Germany.",
+          "confidence": "low",
+          "source": {
+            "url": "https://roboticsbiz.com/history-of-automatic-milking-systems-ams-timeline/",
+            "title": "History of automatic milking systems (AMS) - Timeline"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1983-08",
+          "event": "At the practical dairy farming school in Oentjerk, a prototype automatically attached to a cow and milked it for the first time.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://onh.nl/verhaal/levend-erfgoed-de-noord-hollandse-melkkoe",
+            "title": "Levend erfgoed: de Noord-Hollandse melkkoe"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1984",
+          "event": "IMAG ran an 11-week trial of voluntary milking on its experimental farm De Vijf Roeden. Cows visited the feeder about 5.4 times a day and gave about 5 kg more milk than with twice-daily milking. Students attached the clusters by hand.",
+          "confidence": "low",
+          "source": {
+            "url": "https://animal-health-management.blogspot.com/2012/03/automatic-milking-little-history.html",
+            "title": "Automatic milking: a little history"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1992",
+          "event": "The Lely Astronaut prototype milked its first cow in summer 1992. Lely installed the prototype at two Dutch dairy farms.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.lely.com/global/company/heritage/",
+            "title": "The history of Lely"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1995",
+          "event": "Lely made the official market introduction of the Astronaut milking robot.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.lely.com/global/company/heritage/",
+            "title": "The history of Lely"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2020",
+          "event": "AMS manufacturers estimated about 50,000 units installed worldwide, mostly in Europe and Canada.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7912558",
+            "title": "Review of automatic milking systems (PMC7912558)"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2014,
+          "statement": "Products and services using Agricultural robots are generally available around 2021",
+          "verdict": "hit",
+          "about": {
+            "title": "Agricultural robots",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-039"
+        }
+      ]
+    },
+    "tech:controlled-environment-agriculture-d52839fb-7a70-4f33-8fa4-6000a3be6dbb": {
+      "level": 9,
+      "explainer": "controlled-environment-agriculture",
+      "explainer_text": {
+        "headline": "Algorithms set the greenhouse climate from plant health, weather forecasts and energy costs.",
+        "caption": "Temperature, humidity, CO2 and light are steered to the crop, a way to adapt food production to places such as deserts, cities and arctic regions."
+      },
+      "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
+        "In controlled environment agriculture, sensors in a greenhouse or indoor farm track the conditions around the crop. A climate computer then adjusts temperature, humidity, light, carbon dioxide and nutrient supply. Some systems use machine learning to choose these settings from plant health, weather forecasts and energy costs. Closed water loops recover water and use it again, and LED lamps can be tuned to supply light for the plants.",
+        "The aim is to produce food where open fields struggle, such as deserts, cities and arctic regions. Unlike field farming, the grower sets much of the crop's environment instead of depending on the local weather."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1861",
+          "event": "Mangon used carbon lamps on plants, an early report that plants respond to electric light in place of sunlight.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.controlledenvironments.org/history-and-applications-in-controlled-environments-j-downs/",
+            "title": "History and applications in controlled environments (R. J. Downs)"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1927-12-27",
+          "event": "Patent application for producing artificial climates (temperature, humidity and light in an enclosure), stating that conditions under which plants thrive could be produced in any locality.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/US1827530",
+            "title": "US1827530A - Method and apparatus for producing artificial climates"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1949",
+          "event": "Earhart Plant Research Laboratory (first phytotron) built at Caltech under Frits Went: a lab that controls temperature, light and humidity for plant growth experiments.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Phytotron",
+            "title": "Phytotron"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1963",
+          "event": "Othmar Ruthner's first tower greenhouse prototype, 11 m tall with a circulating chain carrying plants, built at the Langenlois gardening school.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mdpi.com/2071-1050/12/13/5378",
+            "title": "Vegetable and Gardening Tower of Othmar Ruthner in the Voivodeship Park of Culture and Recreation in Chorzów: The First Example of Vertical Farming in Poland"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1964",
+          "event": "Ruthner's tower greenhouse ran at the Vienna International Horticultural Exhibition (WIG 64) and supplied fresh food to restaurants on the site.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mdpi.com/2071-1050/12/13/5378",
+            "title": "Vegetable and Gardening Tower of Othmar Ruthner in the Voivodeship Park of Culture and Recreation in Chorzów: The First Example of Vertical Farming in Poland"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1972",
+          "event": "The controlled-environment greenhouse complex on Saadiyat Island, run by Abu Dhabi's Arid Lands Research Centre with University of Arizona, reached about a ton of vegetables a day by mid-1972.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://iavs.info/spotlight-on-dr-merle-jensen-key-member-of-the-iavs-research-group-known-worldwide-for-decades-of-research-into-sand-culture/",
+            "title": "Spotlight on Dr. Merle Jensen"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1974",
+          "event": "Hoogendoorn introduced TUCO, the first climate computer designed specifically for the greenhouse industry. It built 150 systems.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.hortidaily.com/article/9819508/climate-computer-pioneer-reflects-on-half-a-century-with-hoogendoorn",
+            "title": "Climate computer pioneer reflects on half a century with Hoogendoorn"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025",
+          "event": "Market report on the Dutch commercial greenhouse market names several climate-control and greenhouse suppliers (Priva, KUBO, Ridder, Bom, Certhon) and covers Hoogendoorn; data-driven climate platforms are in use.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mordorintelligence.com/industry-reports/netherlands-commercial-greenhouse-market",
+            "title": "Netherlands Commercial Greenhouse Market Size and Share"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2020,
+          "statement": "Many countries lack the land mass or infrastructure to produce high-quality produce, so they’re bringing traditional agriculture indoors and underground, using high-tech robotics, irrigation, and lighting systems to cultivate food.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Indoor Plant Factories",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-242"
+        },
+        {
+          "year": 2021,
+          "statement": "Many countries lack the land mass or infrastructure to grow high-quality produce, so they’re bringing traditional agriculture indoors and underground, using high-tech robotics, irrigation, and lighting systems to cultivate food.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Indoor Plant Factories",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-486"
+        }
+      ]
+    },
     "tech:plant-based-meat-alternatives-f77432ad-f0b6-44bb-8dbf-cce9407c0e39": {
       "level": 8,
       "explainer": "plant-based-meat-alternatives",
@@ -6314,101 +6586,121 @@
         }
       ]
     },
-    "tech:soft-robotic-grippers-2b0c495a-4475-4a13-b8f7-00bb8340cc44": {
-      "level": 8,
-      "explainer": "soft-robotic-grippers",
+    "tech:next-gen-indoor-farming-rigs-1d1eccda-4f0f-4760-8429-c233730f5894": {
+      "level": 9,
+      "explainer": "next-gen-indoor-farming-rigs",
       "explainer_text": {
-        "headline": "Loose grains flow around an irregular shape, then vacuum locks them solid.",
-        "caption": "In this granular jamming design, one kind of soft gripper, the grip adapts to the object passively, which reduces the need for complex sensing and precise control."
+        "headline": "Sealed, stacked layers give crops their own light, nutrients and climate, without arable land.",
+        "caption": "Produce can grow year-round near the people who eat it, though the equipment takes heavy capital investment."
       },
       "description": [
-        "It works in real use.",
+        "It is fully proven.",
         "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
-        "The fingers of a soft gripper are made of silicone, polyurethane or similar polymers. Usually compressed air inflates chambers inside them to bend them around an object, though cables or liquids can drive them instead. Another design presses a grain-filled flexible pouch against the object, then applies vacuum to lock the grains solid.",
-        "Soft grippers handle fragile goods such as ripe fruit and pastries, and one gripper can take varied shapes without a tool change. Unlike rigid grippers, they spread contact force and adapt passively, so they need less sensing and control."
+        "Stacked trays feed plant roots with nutrient-rich water or mist, while light-emitting diodes supply colors tuned to how plants grow. Embedded controllers adjust carbon dioxide, humidity, nutrient doses and airflow for the layers. A digital model of the farm can help hold each layer near its target conditions.",
+        "These farms grow produce all year close to the people who eat it, and yield far more per floor area than open fields. Their limit comes from the sealed design: equipment and energy must supply the light and climate that a field gets from outdoors."
       ],
       "history": [
         {
+          "level": 1,
+          "reached_on": "1868",
+          "event": "Andrei Famintsyn used artificial light for plant research and showed that plants may assimilate carbon dioxide and form starch under it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ru.wikipedia.org/wiki/Фаминцын,_Андрей_Сергеевич",
+            "title": null
+          }
+        },
+        {
           "level": 2,
-          "reached_on": "1984-01-05",
-          "event": "Bridgestone and Hitachi filed a Japanese patent for a robot hand with rubber, braided pneumatic contracting bodies that grip objects softly without damage.",
+          "reached_on": "1906-10-06",
+          "event": "Reginald Fessenden filed a patent for a fully enclosed growing house with movable plant trays, electric lamps and a controlled artificial climate. It reports no experiments.",
           "confidence": "medium",
           "source": {
-            "url": "https://patents.google.com/patent/JPS60146695A/en",
-            "title": "JPS60146695A - Robot hand"
+            "url": "https://patents.google.com/patent/US1121722",
+            "title": "US1121722A - Agricultural engineering"
           }
         },
         {
-          "level": 3,
-          "reached_on": "2010-09-22",
-          "event": "Brown et al. (University of Chicago, Cornell, iRobot) posted the first experiments of a universal gripper made of a granular-filled membrane that jams under vacuum to grip varied objects.",
-          "confidence": "high",
+          "level": 7,
+          "reached_on": "1973",
+          "event": "General Electric developed an indoor hydroponic farm in Syracuse, NY, funded by the US Department of Defense. It was later called Geniponics.",
+          "confidence": "low",
           "source": {
-            "url": "https://arxiv.org/abs/1009.4444",
-            "title": "Universal Robotic Gripper based on the Jamming of Granular Material"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2011-01-21",
-          "event": "George Whitesides' group at Harvard reported a starfish-shaped pneumatic elastomer gripper prototype, fed with air through a thin tube, that closes like a hand and lifts a raw egg without breaking it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://phys.org/news/2011-01-soft-pneumatic-elastomers-robotic-arms.html",
-            "title": "Soft pneumatic elastomers for robotic arms"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2015-05",
-          "event": "Harvard (Wood lab, Wyss Institute) field-tested soft elastomer grippers on a remotely operated vehicle in the Red Sea at 100 to 170 m, collecting delicate coral intact.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://wyss.harvard.edu/news/squishy-robot-fingers-aid-deep-sea-exploration",
-            "title": "Squishy robot fingers aid deep sea exploration"
+            "url": "https://urbanagnews.com/blog/news/early-history-of-indoor-agriculture-associated-technology-development/",
+            "title": "Early history of indoor agriculture and associated technology development (Cary Mitchell, Purdue)"
           }
         },
         {
           "level": 8,
-          "reached_on": "2015-12",
-          "event": "Soft Robotics Inc. made its elastomer pneumatic soft gripper commercially available in late 2015, mounted on third-party industrial robot arms such as ABB.",
+          "reached_on": "1983",
+          "event": "Miura Farm, Japan's first commercial plant factory with artificial lighting, was established.",
           "confidence": "medium",
           "source": {
-            "url": "https://techcrunch.com/?p=1464857",
-            "title": "How marine biology inspired Soft Robotics' industrial grippers"
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3881955",
+            "title": "Closed plant production systems: plant factory with artificial lighting (review)"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2018-06",
+          "event": "Plant factories were in routine use in several countries. Japan had 182 and the US had 56 commercial indoor farms in 2017. Vendors such as Espec Mic sold complete rack, control and lighting systems.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://spectrum.ieee.org/the-green-promise-of-vertical-farms",
+            "title": "The Green Promise of Vertical Farms"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2023,
-          "statement": "A key feature of soft robotics is their ability to gently grab and pick up objects.",
+          "year": 2019,
+          "statement": "Indoor and Outdoor Plant Factories and Microfarms",
           "verdict": "renamed",
           "about": {
-            "title": "Getting a Grip",
-            "relation": "same"
+            "title": "Indoor and Outdoor Plant Factories and Microfarms",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-399"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-220"
         },
         {
-          "year": 2024,
-          "statement": "Traditionally, robots have not been nimble enough to handle delicate objects: They apply too much force, making them unsuitable for human replacement.",
-          "verdict": null,
+          "year": 2020,
+          "statement": "Many countries lack the land mass or infrastructure to produce high-quality produce, so they’re bringing traditional agriculture indoors and underground, using high-tech robotics, irrigation, and lighting systems to cultivate food.",
+          "verdict": "persisted",
           "about": {
-            "title": "Soft Robotics/Getting a Grip",
+            "title": "Indoor Plant Factories",
             "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-431"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-242"
         },
         {
-          "year": 2025,
-          "statement": "Soft robotics is advancing rapidly, transforming industries from logistics to health care by enabling robots to grip objects with human-like dexterity.",
-          "verdict": null,
+          "year": 2021,
+          "statement": "Many countries lack the land mass or infrastructure to grow high-quality produce, so they’re bringing traditional agriculture indoors and underground, using high-tech robotics, irrigation, and lighting systems to cultivate food.",
+          "verdict": "renamed",
           "about": {
-            "title": "Soft Robotics Get a Grip",
+            "title": "Indoor Plant Factories",
             "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-421"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-486"
+        },
+        {
+          "year": 2022,
+          "statement": "New technologies allow growers to produce plants and insects using alternative techniques, which include aquaponics, hydroponics, and vertical farming.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Indoor Farms",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-514"
+        },
+        {
+          "year": 2023,
+          "statement": "New technologies allow growers to produce plants and insects using alternative techniques, which include aquaponics, hydroponics, and vertical farming.",
+          "verdict": "faded",
+          "about": {
+            "title": "Indoor Farms",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-057"
         }
       ]
     },
@@ -6767,242 +7059,6 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-226"
         }
       ]
-    },
-    "tech:next-gen-indoor-farming-rigs-1d1eccda-4f0f-4760-8429-c233730f5894": {
-      "level": 9,
-      "explainer": "next-gen-indoor-farming-rigs",
-      "explainer_text": {
-        "headline": "Sealed, stacked layers give crops their own light, nutrients and climate, without arable land.",
-        "caption": "Produce can grow year-round near the people who eat it, though the equipment takes heavy capital investment."
-      },
-      "description": [
-        "It is fully proven.",
-        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
-        "Stacked trays feed plant roots with nutrient-rich water or mist, while light-emitting diodes supply colors tuned to how plants grow. Embedded controllers adjust carbon dioxide, humidity, nutrient doses and airflow for the layers. A digital model of the farm can help hold each layer near its target conditions.",
-        "These farms grow produce all year close to the people who eat it, and yield far more per floor area than open fields. Their limit comes from the sealed design: equipment and energy must supply the light and climate that a field gets from outdoors."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1868",
-          "event": "Andrei Famintsyn used artificial light for plant research and showed that plants may assimilate carbon dioxide and form starch under it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ru.wikipedia.org/wiki/Фаминцын,_Андрей_Сергеевич",
-            "title": null
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1906-10-06",
-          "event": "Reginald Fessenden filed a patent for a fully enclosed growing house with movable plant trays, electric lamps and a controlled artificial climate. It reports no experiments.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US1121722",
-            "title": "US1121722A - Agricultural engineering"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1973",
-          "event": "General Electric developed an indoor hydroponic farm in Syracuse, NY, funded by the US Department of Defense. It was later called Geniponics.",
-          "confidence": "low",
-          "source": {
-            "url": "https://urbanagnews.com/blog/news/early-history-of-indoor-agriculture-associated-technology-development/",
-            "title": "Early history of indoor agriculture and associated technology development (Cary Mitchell, Purdue)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1983",
-          "event": "Miura Farm, Japan's first commercial plant factory with artificial lighting, was established.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3881955",
-            "title": "Closed plant production systems: plant factory with artificial lighting (review)"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2018-06",
-          "event": "Plant factories were in routine use in several countries. Japan had 182 and the US had 56 commercial indoor farms in 2017. Vendors such as Espec Mic sold complete rack, control and lighting systems.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://spectrum.ieee.org/the-green-promise-of-vertical-farms",
-            "title": "The Green Promise of Vertical Farms"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2019,
-          "statement": "Indoor and Outdoor Plant Factories and Microfarms",
-          "verdict": "renamed",
-          "about": {
-            "title": "Indoor and Outdoor Plant Factories and Microfarms",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-220"
-        },
-        {
-          "year": 2020,
-          "statement": "Many countries lack the land mass or infrastructure to produce high-quality produce, so they’re bringing traditional agriculture indoors and underground, using high-tech robotics, irrigation, and lighting systems to cultivate food.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Indoor Plant Factories",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-242"
-        },
-        {
-          "year": 2021,
-          "statement": "Many countries lack the land mass or infrastructure to grow high-quality produce, so they’re bringing traditional agriculture indoors and underground, using high-tech robotics, irrigation, and lighting systems to cultivate food.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Indoor Plant Factories",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-486"
-        },
-        {
-          "year": 2022,
-          "statement": "New technologies allow growers to produce plants and insects using alternative techniques, which include aquaponics, hydroponics, and vertical farming.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Indoor Farms",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-514"
-        },
-        {
-          "year": 2023,
-          "statement": "New technologies allow growers to produce plants and insects using alternative techniques, which include aquaponics, hydroponics, and vertical farming.",
-          "verdict": "faded",
-          "about": {
-            "title": "Indoor Farms",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-057"
-        }
-      ]
-    },
-    "tech:soft-robotics-and-bio-inspired-grippers-1be7c2c5-03e1-4f07-ae95-f929bae05cce": {
-      "level": 8,
-      "explainer": "soft-robotic-grippers",
-      "explainer_text": {
-        "headline": "Loose grains flow around an irregular shape, then vacuum locks them solid.",
-        "caption": "In this granular jamming design, one kind of soft gripper, the grip adapts to the object passively, which reduces the need for complex sensing and precise control."
-      },
-      "description": [
-        "It works in real use.",
-        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
-        "The fingers of a soft gripper are made of silicone, polyurethane or similar polymers. Usually compressed air inflates chambers inside them to bend them around an object, though cables or liquids can drive them instead. Another design presses a grain-filled flexible pouch against the object, then applies vacuum to lock the grains solid.",
-        "Soft grippers handle fragile goods such as ripe fruit and pastries, and one gripper can take varied shapes without a tool change. Unlike rigid grippers, they spread contact force and adapt passively, so they need less sensing and control."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1984-01-05",
-          "event": "Bridgestone and Hitachi filed a Japanese patent for a robot hand with rubber, braided pneumatic contracting bodies that grip objects softly without damage.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/JPS60146695A/en",
-            "title": "JPS60146695A - Robot hand"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2010-09-22",
-          "event": "Brown et al. (University of Chicago, Cornell, iRobot) posted the first experiments of a universal gripper made of a granular-filled membrane that jams under vacuum to grip varied objects.",
-          "confidence": "high",
-          "source": {
-            "url": "https://arxiv.org/abs/1009.4444",
-            "title": "Universal Robotic Gripper based on the Jamming of Granular Material"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2011-01-21",
-          "event": "George Whitesides' group at Harvard reported a starfish-shaped pneumatic elastomer gripper prototype, fed with air through a thin tube, that closes like a hand and lifts a raw egg without breaking it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://phys.org/news/2011-01-soft-pneumatic-elastomers-robotic-arms.html",
-            "title": "Soft pneumatic elastomers for robotic arms"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2015-05",
-          "event": "Harvard (Wood lab, Wyss Institute) field-tested soft elastomer grippers on a remotely operated vehicle in the Red Sea at 100 to 170 m, collecting delicate coral intact.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://wyss.harvard.edu/news/squishy-robot-fingers-aid-deep-sea-exploration",
-            "title": "Squishy robot fingers aid deep sea exploration"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2015-12",
-          "event": "Soft Robotics Inc. made its elastomer pneumatic soft gripper commercially available in late 2015, mounted on third-party industrial robot arms such as ABB.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://techcrunch.com/?p=1464857",
-            "title": "How marine biology inspired Soft Robotics' industrial grippers"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "A key feature of soft robotics is their ability to gently grab and pick up objects.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Getting a Grip",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-399"
-        },
-        {
-          "year": 2024,
-          "statement": "Traditionally, robots have not been nimble enough to handle delicate objects: They apply too much force, making them unsuitable for human replacement.",
-          "verdict": null,
-          "about": {
-            "title": "Soft Robotics/Getting a Grip",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-431"
-        },
-        {
-          "year": 2025,
-          "statement": "Soft robotics is advancing rapidly, transforming industries from logistics to health care by enabling robots to grip objects with human-like dexterity.",
-          "verdict": null,
-          "about": {
-            "title": "Soft Robotics Get a Grip",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-421"
-        }
-      ]
-    }
-  },
-  "compare_finding": {
-    "text": "Farming in Brazil emits more greenhouse gas than in 2015, in the Netherlands and Denmark less.",
-    "line": "Greenhouse gases from farming",
-    "since": 2015,
-    "share": false,
-    "maps": {
-      "netherlands-foodtech": {
-        "from": 19.17,
-        "to": 17.73
-      },
-      "denmark-foodtech": {
-        "from": 12.78,
-        "to": 11.35
-      },
-      "brazil-foodtech": {
-        "from": 551.91,
-        "to": 626.71
-      }
     }
   }
 }
